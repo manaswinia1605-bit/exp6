@@ -1,1 +1,1 @@
- print ('v0.9 beta') 
+ print ('v1.1 stable') 
